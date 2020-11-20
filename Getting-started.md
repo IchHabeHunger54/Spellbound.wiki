@@ -6,11 +6,11 @@ You start your progress in this mod by establishing a magic mushroom farm. Magic
 
 The first two mushroom types you get are speckled red (red mushroom + gold nugget) and speckled orange (brown mushroom + iron nugget). These two can be bred to speckled pink mushrooms by planting them on the ground (any solid block will do):
 
-![Speckled Pink Mushroom Breeding](https://github.com/IchHabeHunger54/spellbound/blob/master/wiki/speckled_blue_mushroom.png)
+![Speckled Pink Mushroom Breeding](https://github.com/IchHabeHunger54/spellbound/blob/master/wiki/speckled_pink_mushroom.png)
 
 At some point, the speckled pink mushroom will appear between these two. Using this newly created speckled pink mushroom and the speckled red mushroom, you can create a speckled blue mushroom:
 
-![Speckled Blue Mushroom Breeding](https://github.com/IchHabeHunger54/spellbound/blob/master/wiki/speckled_pink_mushroom.png)
+![Speckled Blue Mushroom Breeding](https://github.com/IchHabeHunger54/spellbound/blob/master/wiki/speckled_blue_mushroom.png)
 
 After you have some of each type of speckled mushroom, you are ready for the next tier of mushrooms.
 
