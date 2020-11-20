@@ -64,7 +64,7 @@ Spells can be split into two groups based on what they affect: self spells (that
 
 ## Ultimate Spells
 
-Except for Panic Room and Spell Shield, all of these are made by combining Cold Blast, Greater Fireball, Area Lightning, Redstone and a special ingredient.
+Except for Panic Room and Spell Shield, all of these are made by combining Cold Blast, Greater Fireball, Area Lightning, Redstone and a special ingredient. All of these have a use duration of 5 seconds.
 
 - Archmagic: Gives you a minute of Archmagic, which allows you to instantly cast any spell. Special ingredient: Spell Shield.
 - Disintegrate: Dissolves all nearby living in a burst of fire. Special ingredient: Lava Bucket.
